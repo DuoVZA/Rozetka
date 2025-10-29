@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rozetka</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div id="target"></div>
+
+    <template id="card">
+        {{#computer}}
+        <div class="card">
+            <a href=""><img src="{{image}}" alt="{{title}}"></a>
+            <a href=""><p>{{name}}</p></a>
+            <p class="price">{{price}} грн</p>
+            <a href=""><img class="shoppingCart" src="{{img}}"></a>
+        </div>
+        {{/computer}}
+    </template>
+
+    <script src="./mustache.min.js"></script>
+    <script>
+        let computer = [
+            {
+                image: "./images/1.jpg.webp",
+                title: "Acer Nitro Lite",
+                name: "Ноутбук Acer Nitro Lite NL16-71G-56P7",
+                price: 31999,
+                img: "./images/shopping-cart.png"
+            },
+            {
+                image: "./images/2.jpg.webp",
+                title: "ASUS TUF Gaming F16",
+                name: "Ноутбук ASUS TUF Gaming F16 (2025) FX608JMR-RV024",
+                price: 64999,
+                img: "./images/shopping-cart.png"
+            },
+            {
+                image: "./images/3.jpg.webp",
+                title: "HP Victus Gaming Laptop",
+                name: "Ноутбук HP Victus Gaming Laptop 15-fa2037ua",
+                price: 57999,
+                img: "./images/shopping-cart.png"
+            },
+            {
+                image: "./images/4.jpg.webp",
+                title: "ASUS TUF Gaming A15",
+                name: "Ноутбук ASUS TUF Gaming A15 FA506NCG-HN206",
+                price: 37999,
+                img: "./images/shopping-cart.png"
+            },
+            {
+                image: "./images/5.jpg.webp",
+                title: "Acer Nitro V 15",
+                name: "Ноутбук Acer Nitro V 15 ANV15-52-52UE",
+                price: 46999,
+                img: "./images/shopping-cart.png"
+            },
+            {
+                image: "./images/6.jpg.webp",
+                title: "HP Victus Gaming Laptop",
+                name: "Ноутбук HP Victus Gaming Laptop 15-fa2710ua",
+                price: 34999,
+                img: "./images/shopping-cart.png"
+            },
+            {
+                image: "./images/7.jpg.webp",
+                title: "ASUS TUF Gaming A16",
+                name: "Ноутбук ASUS TUF Gaming A16 (2025) FA608UM-RV015",
+                price: 61999,
+                img: "./images/shopping-cart.png"
+            },
+            {
+                image: "./images/8.jpg.webp",
+                title: "Acer Nitro Lite",
+                name: "Ноутбук Acer Nitro Lite NL16-71G-58HN (NH.DAEEU.001)",
+                price: 38999,
+                img: "./images/shopping-cart.png"
+            },
+            {
+                image: "./images/9.jpg.webp",
+                title: "Acer Nitro V 15",
+                name: "Ноутбук Acer Nitro V 15 ANV15-51-97CG (NH.QQEEU.00R)",
+                price: 56999,
+                img: "./images/shopping-cart.png"
+            },
+            {
+                image: "./images/10.jpg.webp",
+                title: "Lenovo LOQ",
+                name: "Ноутбук Lenovo LOQ 15IRX10 (83JE00GYRA)",
+                price: 57999,
+                img: "./images/shopping-cart.png"
+            }
+        ];
+
+        window.addEventListener("DOMContentLoaded", function() {
+            let template = document.querySelector("#card").innerHTML;
+            let rendered = Mustache.render(template, { computer });
+            document.getElementById("target").innerHTML = rendered;
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+body {
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+}
+
+#target {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    overflow: visible;
+}
+
+.card {
+    width: 300px;
+    height: 500px;
+    border: 1px solid;
+    text-align: center;
+    background-color: white;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    z-index: 0;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    z-index: 10;
+}
+
+.card img {
+    height: 200px;
+    padding-top: 10px;
+    object-fit: contain;
+}
+
+p {
+    text-align: left;
+    padding: 10px 20px;
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Контейнер для ціни і кошика */
+.price-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    margin-top: 20px;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: bold;
+    color: red;
+    margin: 0;
+}
+
+/* Іконка кошика */
+.shoppingCart {
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: red;
+}
